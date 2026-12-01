@@ -1,0 +1,2 @@
+Modelo,RMSE Dummy test,RMSE modelo test,Mejora RMSE test,Mejora test (%),IC inferior,IC superior,RMSE original experimento,RMSE permutado medio,Desviación estándar real,Desviación estándar predicha
+HistGradientBoosting,26.455809699605947,26.449084943095542,0.006724756510404717,0.025418827043138584,0.003424230918882909,0.009742940391149979,26.516619472285228,26.52411641500715,26.45574589374378,0.6298163253933136
