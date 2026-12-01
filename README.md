@@ -4,6 +4,7 @@ En este proyecto se quiere entrenar un algoritmo de regresión para predecir los
 
 ## ESTRUCTURA DEL REPOSITORIO
 
+```text
 |   .gitattributes
 |   README.md
 |   requirements.txt
